@@ -1,0 +1,31 @@
+{
+  "network": "stellar-testnet",
+  "sender": "GACQWIHURSL6RZCKZMLLW6YOQCDVFN4G7XZCIN23HMNMPER5GYKS74KV",
+  "recipient": "GCNTLY334J4VHF6IZIXPBLPUNIL5Z3DZ7WVK3IHKHP3FEVFVPRRACVNU",
+  "gift": {
+    "tx_hash": "d385fc16474465514e2429f7e0250d8ffa6a2f95fc2f111df52d08b77ac354a5",
+    "balance_id": "000000006b4bc712a54545be67a37fbf4a0ca3e042db5f087bae49baed15537a8177f5bd",
+    "recipient": "GCNTLY334J4VHF6IZIXPBLPUNIL5Z3DZ7WVK3IHKHP3FEVFVPRRACVNU",
+    "amount": "25",
+    "asset": "XLM",
+    "expiry_unix": 1800341008
+  },
+  "listed_for_recipient": [
+    "000000006b4bc712a54545be67a37fbf4a0ca3e042db5f087bae49baed15537a8177f5bd"
+  ],
+  "claim": {
+    "tx_hash": "91da35d57f0e021aa8b2ba48de6222a53cb062eb9342cfd5a552f3b150f472d8",
+    "balance_id": "000000006b4bc712a54545be67a37fbf4a0ca3e042db5f087bae49baed15537a8177f5bd",
+    "claimer": "GCNTLY334J4VHF6IZIXPBLPUNIL5Z3DZ7WVK3IHKHP3FEVFVPRRACVNU"
+  },
+  "balances_before": {
+    "sender": "10000.0000000",
+    "recipient": "10000.0000000"
+  },
+  "balances_after": {
+    "sender": "9974.9999900",
+    "recipient": "10024.9999900"
+  },
+  "explorer_create": "https://stellar.expert/explorer/testnet/tx/d385fc16474465514e2429f7e0250d8ffa6a2f95fc2f111df52d08b77ac354a5",
+  "explorer_claim": "https://stellar.expert/explorer/testnet/tx/91da35d57f0e021aa8b2ba48de6222a53cb062eb9342cfd5a552f3b150f472d8"
+}

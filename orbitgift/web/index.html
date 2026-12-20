@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>OrbitGift — Stellar gift cards</title>
+<style>
+body{font-family:system-ui,sans-serif;background:#0b1020;color:#eef;margin:0;padding:2rem}
+main{max-width:720px;margin:auto}h1{font-size:2.4rem}.card{background:#161d38;border-radius:16px;padding:1.2rem;margin:1rem 0}
+input,button{font-size:1rem;padding:.7rem;border-radius:10px;border:0;width:100%;box-sizing:border-box;margin:.3rem 0}
+button{background:#7c5cff;color:#fff;cursor:pointer}pre{white-space:pre-wrap;word-break:break-all}
+small{color:#aab}
+</style></head><body><main>
+<h1>🎁 OrbitGift</h1>
+<p>Gift cards on Stellar claimable balances. The recipient claims before expiry;
+the sender auto-refunds after. No escrow server, no custodian — the ledger holds the gift.</p>
+<div class="card"><h2>Check gifts for an address (testnet, read-only)</h2>
+<input id="addr" placeholder="G... Stellar address">
+<button onclick="check()">Check claimable gifts</button>
+<pre id="out"></pre>
+<small>Read-only: this page never asks for a secret key. Create/claim with the CLI,
+where secrets stay in your environment.</small></div>
+<div class="card"><h2>How it works</h2><ol>
+<li>Sender creates a claimable balance (XLM or USDC) for the recipient.</li>
+<li>Recipient claims any time before expiry — even with a brand-new account.</li>
+<li>If unclaimed, the sender reclaims after expiry. Nothing is ever lost.</li></ol></div>
+</main><script>
+async function check(){
+  const a=document.getElementById('addr').value.trim(), out=document.getElementById('out');
+  out.textContent='Loading…';
+  try{
+    const r=await fetch('https://horizon-testnet.stellar.org/claimable_balances?claimant='+encodeURIComponent(a)+'&limit=20&order=desc');
+    const j=await r.json();
+    const rec=(j._embedded&&j._embedded.records)||[];
+    out.textContent=rec.length?rec.map(x=>x.amount+' '+x.asset+'\n'+x.id).join('\n\n'):'No claimable gifts for this address.';
+  }catch(e){out.textContent='Error: '+e.message;}
+}
+</script></body></html>
