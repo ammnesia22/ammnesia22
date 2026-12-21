@@ -6,6 +6,8 @@ Send XLM or USDC as a gift the recipient can claim any time before expiry.
 If they never claim, you reclaim it automatically after expiry. The Stellar
 ledger itself escrows the funds: no server, no custodian, nothing to lose.
 
+![OrbitGift web checker](docs/screenshot-web-checker.svg)
+
 ## Why
 
 Tipping creators, family remittances, event prizes and bonuses all share one
@@ -58,7 +60,19 @@ address. It never asks for a secret key.
 
 ## Evidence
 
-Live testnet create + claim transactions are recorded in `evidence.json`
-with explorer links.
+Live Stellar testnet evidence (25 XLM gift):
+
+- Create transaction: [`d385fc16474465514e2429f7e0250d8ffa6a2f95fc2f111df52d08b77ac354a5`](https://stellar.expert/explorer/testnet/tx/d385fc16474465514e2429f7e0250d8ffa6a2f95fc2f111df52d08b77ac354a5)
+- Claim transaction: [`91da35d57f0e021aa8b2ba48de6222a53cb062eb9342cfd5a552f3b150f472d8`](https://stellar.expert/explorer/testnet/tx/91da35d57f0e021aa8b2ba48de6222a53cb062eb9342cfd5a552f3b150f472d8)
+- Balance ID: `000000006b4bc712a54545be67a37fbf4a0ca3e042db5f087bae49baed15537a8177f5bd`
+- Result: sender decreased by 25 XLM and recipient increased by 25 XLM, minus network fees. Full record: `evidence.json`.
+
+## Market fit
+
+OrbitGift is for creator tips, family remittances, event prizes, employee bonuses, and game rewards where the recipient may not be ready to receive funds immediately. The sender gets an automatic refund path after expiry; the recipient gets a clear claim window. No traction or revenue metrics are claimed yet.
+
+## AI disclosure
+
+AI assisted with code generation, tests, documentation, demo production, and submission preparation. The human owner reviewed the hackathon rules, product scope, and final submission. The implementation uses Stellar claimable balances directly; no custodian or escrow server holds the gift.
 
 MIT © AMMNESIA STUDIO
