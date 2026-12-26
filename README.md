@@ -1,34 +1,32 @@
 # AMMNESIA STUDIO
 
-Building an AI content studio from Indonesia — AI animal stories, agent skills, bots & experiments.
+Building practical AI tools, agent skills, and emotional AI animal stories from Indonesia.
 
-We create emotional AI animal story videos, practical agent skills, and small playful tools. Explore our work below.
+We focus on small, testable systems: creator QA, agent safety, security evidence, and short-form storytelling for international audiences.
 
-## Agent Skills on Agensi
+## Featured work
 
-Browse all skills on our creator page: [AMMNESIA STUDIO on Agensi](https://www.agensi.io/creators/am-vengeance)
+- **[Night Janitor](https://github.com/ammnesia22/night-janitor)** — an overnight repository maintenance crew with read-only scouting, safe mechanical fixes, verification, and a morning report.
+- **[Orbit Spend Guard](https://github.com/ammnesia22/stellar-orbit-spend-guard)** — a Stellar/Soroban spending guardrail for AI agents with per-transaction and daily limits, allowlists, pause, and revoke.
+- **[HookBrief Studio](https://github.com/ammnesia22/codegeist-hookbrief)** — a Jira Forge app that scores short-video hooks and turns an issue into a 30-second production brief.
+- **[Open Agentic Ammnesia Studio](https://github.com/ammnesia22/open-agentic-ammnesia-studio)** — a browser-run creator-agent team for video direction, viral research, picture books, and website QA checklists.
 
-| Skill | Price |
-| --- | --- |
-| [Picture Book Producer](https://www.agensi.io/skills/picture-book-producer) | US$12.99 |
-| [Motion Control Director](https://www.agensi.io/skills/motion-control-director) | US$14.99 |
-| [Website Bug Hunter](https://www.agensi.io/skills/website-bug-hunter) | US$9.99 |
-| [Viral Content Hunter](https://www.agensi.io/skills/viral-content-hunter) | US$7.99 |
-| AI Video Director *(pending review)* | US$9.99 |
+## Products and services
 
-## E-books on Gumroad
+- **[AI Animal Shorts QA Kit](https://ammnesia.gumroad.com/l/ai-animal-shorts-stop-character-drift)** — planning, storyboard, continuity QC, and learning trackers for AI animal short creators.
+- **[Wild Indonesia Wallpapers](https://ko-fi.com/s/0722df20a4)** — 12 premium phone wallpapers featuring Indonesian wildlife.
+- **[Agent skills on Agensi](https://www.agensi.io/creators/am-vengeance)** — practical skills for AI video, picture books, viral research, and website QA.
+- **[AI animal story videos on Fiverr](https://www.fiverr.com/ammnesia_studio/create-an-emotional-ai-animal-story-video-for-reels-and-shorts)** — emotional vertical stories for Reels and Shorts.
 
-- **Milo** — [Get the Milo e-book on Gumroad](https://ammnesia.gumroad.com/l/bqipsw)
-- **Nala** — [Get the Nala e-book on Gumroad](https://ammnesia.gumroad.com/l/vuyyoa)
+## How we work
 
-## Work With Us
+- Original concepts and characters.
+- Evidence before claims; limitations stated plainly.
+- Local-first QA and security testing with dummy data.
+- No virality, revenue, or security guarantees.
 
-- 🎬 [Order an emotional AI animal story video for Reels and Shorts on Fiverr](https://www.fiverr.com/ammnesia_studio/create-an-emotional-ai-animal-story-video-for-reels-and-shorts)
-- 🧩 [Agent skills on Agensi](https://www.agensi.io/creators/am-vengeance)
-- 𝕏 [Follow @AMMNESIASTUDIO on X](https://x.com/AMMNESIASTUDIO)
+## Connect
 
-## Featured Projects
-
-- [milo-spot-the-difference](https://github.com/ammnesia22/milo-spot-the-difference) — a spot-the-difference game with Milo.
-- [image-formula](https://github.com/ammnesia22/image-formula) — image formula experiments.
-- [cat-text-3am](https://github.com/ammnesia22/cat-text-3am) — a cat texting you at 3 AM.
+- X: [@AMMNESIASTUDIO](https://x.com/AMMNESIASTUDIO)
+- Gumroad: [ammnesia.gumroad.com](https://ammnesia.gumroad.com)
+- Ko-fi: [ko-fi.com/ammnesiastudio](https://ko-fi.com/ammnesiastudio)
